@@ -7,7 +7,7 @@ Ratel introduces a trivial abstraction of a service in a distributed environment
 
 
 # Manifesto 
-** Mission statement ** : Make intra-company SOA java applications development as simple as possible.
+**Mission statement** : Make intra-company SOA java applications development as simple as possible.
 
 # 30 seconds example
 Imagine a world in which building a distributed SOA application is as simple as that:
@@ -40,4 +40,18 @@ Just inject a service that you want to use to your code:
         int result = service.bar("abc");
       } catch (MyException ex) {
          ...
-      }
+  }
+```
+And this is all you need to have a working distributed SOA system with
+* [[Service discoverability|service-discoverability]]
+* [[Load-balancing|load-balancing]]
+* [[Monitoring|monitoring]]
+* [[Traceability & documentation|traceability]]
+* [[On-line service registry|service-registry]]
+
+# Further reading
+ * [[Configuration|configuration]]
+ * [[How it works?|how-it-works]]
+ * [[Server implementations|server-implementations]]
+ * 
+
