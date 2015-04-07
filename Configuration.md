@@ -1,0 +1,30 @@
+This page describes how to configure Ratel in your application. In order to make it work, you need to perform three simple steps:
+
+## Add dependency to your pom.xml file:
+```xml
+<dependency>
+    <groupId>com.payu.ratel</groupId>
+    <artifactId>ratel-core</artifactId>
+    <version>${ratel.version}</version> <!-- please check maven central for the most recent version -->
+</dependency>
+```
+## Add a property to with an address to the [[registry server|Registry-server]]
+You may choose to use a simple [[Ratel registry server|Ratel-registry-server]] or a [[Zookeeper server|https://zookeeper.apache.org/]]. In each case you need to add just a single property with an address to your service:
+```
+serviceDiscovery.zkHost=<zookeeper-address> # if you are using a zookeeper
+```
+OR:
+```
+serviceDiscovery.address=http://ratel-server.mydomain.com:8090/server/discovery # if you are using ratel server
+```
+
+## Add spring configuration you your application:
+If you are using your own java configuration, just add an annotation @EnableServiceDiscovery on it:
+```java
+@EnableServiceDiscovery
+public class MyConfiguration {...
+```
+Alternatively, you may just add a  _com.payu.ratel.config.ServiceDiscoveryConfig_ confituration by e.g. adding a component scan your xml configuration:
+```xml
+<context:component-scan base-package="com.payu.ratel.config"/>
+```
