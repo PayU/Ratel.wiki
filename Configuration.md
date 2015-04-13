@@ -30,7 +30,8 @@ Alternatively, you may just add a  _com.payu.ratel.config.ServiceDiscoveryConfig
 ```
 
 ## Configure server side absolute address
-**When you are using JBoss as an application container, the two below properties are probably already bind, so you don't need to go through this step.**
+*When you are using JBoss as an application container, the two below properties are probably already bind, so you don't need to go through this step.*
+
 On service provider side you need to configure two properties:
 ```properties
 jboss.bind.address=<network address of the application>
