@@ -47,7 +47,7 @@ And this is all you need to have a working distributed SOA system with
 * [[Load-balancing|load-balancing]]
 * [[Monitoring|monitoring]]
 * [[Traceability & documentation|traceability]]
-* [[On-line service registry|service-registry]]
+* [[On-line service registry|Registry server]]
 
 # Further reading
  * [[Configuration|configuration]]
