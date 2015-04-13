@@ -9,7 +9,7 @@ This page describes how to configure Ratel in your application. In order to make
 </dependency>
 ```
 ## Add a property to with an address to the [[registry server|Registry-server]]
-You may choose to use a simple [[Ratel registry server|Ratel-registry-server]] or a [[Zookeeper server|https://zookeeper.apache.org/]]. In each case you need to add just a single property with an address to your service:
+You may choose to use a simple [[Ratel registry server|Ratel-registry-server]] or a [[Apache Zookeeper server|https://zookeeper.apache.org/]]. In each case you need to add just a single property with an address to your service:
 ```
 serviceDiscovery.zkHost=<zookeeper-address> # if you are using a zookeeper
 ```
