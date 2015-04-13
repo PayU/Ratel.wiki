@@ -6,7 +6,7 @@ Basically, registry server provides two elementary functions:
 And all that with virtually no shared configuration between the two applications.
 
 This diagram shows how it works:
-![sericeProvider->serviceRegistry, client->ServiceRegistry, client->serviceProvider](http://yuml.me/diagram/scruffy/class/[Service Provider{bg:orange}]-1:I am FooService at http&#8725;&#8725;...>[Registry Server], [FooClient]                                                      2:I need FooService ->[Registry Server], [Registry Server]                 3:Find it at http&#8725;&#8725;...                                                          ->[FooClient], [FooClient{bg:orange}]-4:POST http&#8725;&#8725;...         >[Service Provider])
+![sericeProvider->serviceRegistry, client->ServiceRegistry, client->serviceProvider](http://yuml.me/diagram/scruffy/class/[Service Provider{bg:orange}]-1:I am FooService at http:...>[Registry Server], [FooClient]                                                      2:I need FooService ->[Registry Server], [Registry Server]                 3:Find it at http:...                                                          ->[FooClient], [FooClient{bg:orange}]-4:POST http:...         >[Service Provider])
 
 Shortly speaking, the client does not need to know the address of the service provider, it is only [[dependent on its contract|SOA principles]].
 
