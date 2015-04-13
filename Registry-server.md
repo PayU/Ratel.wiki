@@ -11,7 +11,7 @@ This diagram shows how it works:
 
 
 
-![client->ratel->server](http://yuml.me/diagram/scruffy/class/[Service%20Provider]-1%3AI%20am%FooService%20at%20http%3A%2F%2Ffoservice1.mydomain.com%3A4040%2Fservices%2FFooService%3E[Registry Srever][FooClient]I%20need%20FooService-%3E[Ratel%20Server],%20[FooService]publish-%3E[Registry%20Server],%20[FooClient]-%3E[FooService])
+![sericeProvider->serviceRegistry, client->ServiceRegistry, client->serviceProvider](http://yuml.me/diagram/scruffy/class/[Service%20Provider]-1%3AI%20am%FooService%20at%20http%3A%2F%2Ffoservice1.mydomain.com%3A4040%2Fservices%2FFooService%3E[Registry Srever][FooClient]I%20need%20FooService-%3E[Ratel%20Server],%20[FooService]publish-%3E[Registry%20Server],%20[FooClient]-%3E[FooService])
 
 
 Ratel provides two implementations of the registry server:
