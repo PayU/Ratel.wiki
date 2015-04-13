@@ -52,6 +52,6 @@ And this is all you need to have a working distributed SOA system with
 # Further reading
  * [[Configuration|configuration]]
  * [[How it works?|how-it-works]]
- * [[Server implementations|server-implementations]]
+ * [[Server implementations|Registry server]]
  * [[10 minutes tutorial|tutorial]]
 
