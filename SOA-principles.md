@@ -26,4 +26,9 @@ they can be effectively discovered and interpreted._
 Further reading: [[Service discoverability]]
 
 # Dependency on contract 
-Ratel implements a _discoverabiilty by contract principle_, which means that you only need to know the contract (the interface) of a service to be able to use it
+Ratel implements a _discoverability by contract principle_, which means that you only need to know the contract (the interface) of a service to be able to use it.
+
+# Location transparency
+_Service client does need to know or care about location of the service_. 
+
+In Ratel, when you want to use a service, you only need to know its contract.
