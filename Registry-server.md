@@ -13,7 +13,7 @@ Shortly speaking, the client does not need to know the address of the service pr
 But the service registry can be used for other purposes as well. These include:
 * [[Performance Monitoring|Monitoring]]
 * [[Availabilty Monitoring|Monitoring]]
-* [[On-demand scalability|Scalability]]
+* [[On-demand scalability|Ratel features]]
 
 
 
