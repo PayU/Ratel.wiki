@@ -42,7 +42,7 @@ Just inject a service that you want to use to your code:
          ...
   }
 ```
-And this is all you need to have a working distributed SOA system with
+And this is all you need to have a working distributed SOA system with [[features|Ratel features]] such as:
 * [[Service discoverability|service-discoverability]]
 * [[Load-balancing|load-balancing]]
 * [[Monitoring|monitoring]]
@@ -53,5 +53,7 @@ And this is all you need to have a working distributed SOA system with
  * [[Configuration|configuration]]
  * [[How it works?|how-it-works]]
  * [[Server implementations|Registry server]]
+ * [[Testing capabilities]]
  * [[10 minutes tutorial|tutorial]]
+
 
