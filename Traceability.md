@@ -27,7 +27,7 @@ Running ```firstServiceClient.firstJob()``` can produce the following entry in t
 ```bash
 2015-04-14 17:06:47.475  INFO 15056 --- [nio-8031-exec-3] c.p.r.t.s.t.FirstServiceImpl   : doing 1st  1e5b3300-9fb2-4b2e-839d-4bd4774c7bef
 ...
-2015-04-14 17:06:47.679  INFO 15056 --- [nio-8031-exec-5] c.p.r.t.s.t.SecondServiceImpl   : doing 2nd  1e5b3300-9fb2-4b2e-839d-4bd4774c7bef
+2015-04-14 17:06:47.679  INFO 12056 --- [nio-8031-exec-5] c.p.r.t.s.t.SecondServiceImpl   : doing 2nd  1e5b3300-9fb2-4b2e-839d-4bd4774c7bef
 ```
 When you are using a common log collector, you can correlate these two logs by the processId, and build convenient tracing and monitoring dashboards with it
 
