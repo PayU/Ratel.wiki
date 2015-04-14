@@ -27,7 +27,7 @@ If you need to horizontally scale MyService, all you need to do with ratel is to
 If a service is turned off or it fails, it will disappear from the registry server and this information will be populated to all clients within seconds. Effectively, clients will stop sending requests to this instance.
 
 # Heart beat
-All instances of a service automatically get decorated with a [[Heart-beat proxy|Heart beat]] so that you can use external monitoring application to easily check responsiveness of any instance of any service.
+All instances of a service automatically get decorated with a [[Heart-beat proxy|Monitoring]] so that you can use external monitoring application to easily check responsiveness of any instance of any service.
 
 # Performance Monitoring
 By default all execution times of a service invocation both on client and server side are logged so that you can easily create e.g [[Splunk|http://www.splunk.com/]] dashboard with various performance gauges.
