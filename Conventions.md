@@ -14,3 +14,6 @@ http://<value of property jboss.bind.address>:<value of property jboss.bind.port
 This is specific solution, that assumes that both jboss.bind.address and jboss.bind.port are set. In the future a more generic solution of generation of the service absolute address will be implemented.
 
 Progress on this issue is tracked in issue [[#26|https://github.com/PayU-Tech/Ratel/issues/26]]
+
+# Hessian as transport
+By default Ratel uses efficient binary [[Hessian|http://hessian.caucho.com/]] as a transport protocol, but when you use Ratel, you have no direct dependency to Hessian, so the transport may change in the future and it will require no change in your application
