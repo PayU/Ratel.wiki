@@ -23,5 +23,7 @@ they can be effectively discovered and interpreted._
 
 **Ratel uses the [[Registry server]] to ensure that all metadata is implicitly exchanged between services, clients as well as tracing and monitoring applications. The only information that must be shared between them is the address of the registry server**
 
+Further reading: [[Service discoverability]]
+
 # Dependency on contract 
 Ratel implements a _discoverabiilty by contract principle_, which means that you only need to know the contract (the interface) of a service to be able to use it
