@@ -17,7 +17,10 @@ Given the block code:
 public class MyServiceImpl implements MyService {...
 ```
 Ratel will expose this bean at the address constructed according to the following pattern:
-http://\<value of property jboss.bind.address\>:\<value of property jboss.bind.port\>/\<dispatcher servlet's context path\>/ratelServices/\<name of service first interface\>
+
+http://\<value of property jboss.bind.address\>:\<value of property jboss.bind.port\>/\<dispatcher servlet's context path\>/ratelServices/MyService
+
+
 It means that the service provider application must have **jboss.bind.address** and **jboss.bind.port** properties set. 
 
 
