@@ -15,7 +15,7 @@ about services is limited to what is published in service contracts._
 
 We want all non-functional aspects, that are not specific to bare business logic to be explicitly hiden the business contract only. Therefore
 
-**Ratel does not require to pollute the business interface or explicitly use any API to benefit from is [[Mechanisms|Ratel features]]. Business interface is the only valid abstraction of a service**
+**Ratel does not require to pollute the business interface or explicitly use any API to benefit from its [[mechanisms|Ratel features]]. Business interface is the only valid abstraction of a service**
 
 # Service discoverability
 _Services are supplemented with communicative metadata by which
