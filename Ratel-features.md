@@ -33,5 +33,5 @@ All instances of a service automatically get decorated with a [[Heart-beat proxy
 By default all execution times of a service invocation both on client and server side are logged so that you can easily create e.g [[Splunk|http://www.splunk.com/]] dashboard with various performance gauges.
 
 # Process tracing
-Ratel introduces a notion of ProcessContext that is automatically passed along remote service calls. That is, when a client calls a remote Ratel service, all fields of Process context will be automatically bound to a ThreadLocal instance of Process context. For more information please refer to [[Process tracing]]
+Ratel introduces a notion of ProcessContext that is automatically passed along remote service calls. That is, when a client calls a remote Ratel service, all fields of Process context will be automatically bound to a ThreadLocal instance of Process context. For more information please refer to [[Process tracing|Traceability]]
   
