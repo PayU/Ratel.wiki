@@ -6,7 +6,7 @@ Services renew their registration at [[registry server]] every 60 seconds, so th
 In other words **registry server only contains entries for 'alive' services**.
 
 # Processing time logging 
-Ratel can log execution time on both client and server time, so that you can observe any anomalies appearing in this. This feature combined with [[Process tracing]] allows you to measure execution times and communication lags along remote service calls.
+Ratel can log execution time on both client and server time, so that you can observe any anomalies appearing in this. This feature combined with [[Process tracing|Treceability]] allows you to measure execution times and communication lags along remote service calls.
 
 
 # Application specific heart-beat
