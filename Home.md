@@ -7,7 +7,7 @@ Ratel introduces a trivial abstraction of a service in a distributed environment
 
 
 # Manifesto 
-**Mission statement** : Make intra-company SOA java applications development as simple as possible.
+**Mission statement** : Make intra-company [[SOA java applications|SOA principles]] development as simple as possible.
 
 # 30 seconds example
 Imagine a world in which building a distributed SOA application is as simple as that:
