@@ -1,0 +1,17 @@
+This tutorial shows how to create a simple application that uses Ratel mechanisms. 
+
+# Downloading
+All Ratel artifacts are available in the [[maven central|http://search.maven.org/]] repository, so maven will download them for you automatically, as soon as add a dependency to you project.  The only exception to this rule is a ratel-server which is released as a separate executable jar. You can download the ratel server from here:
+[[http://search.maven.org/#artifactdetails%7Ccom.payu.ratel%7Cratel-server%7C1.2.3%7Cjar]] (please note the version number in the url).  
+
+# Starting the server
+Once you downloaded it and saved to your disc, you can run the server in the console:
+```bash
+java -jar ratel-server-<version>.jar
+```
+As the server is up running, we can create and run our first distributed system:
+
+# Implement a server
+In this example we will implement a service with use of spring boot. First, we create appropriate pom.xml with dependendencies to spring boot and ratel:
+```xml
+``` 
