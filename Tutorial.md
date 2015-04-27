@@ -128,10 +128,10 @@ public class MyApplication{
       a = scanner.nextInt();
       b = scanner.nextInt();
       
-      sum = calc.add(a, b);
+      sum = calc.add(a, b); //<- calling the service
       
       try {
-        quotient = String.valueOf(calc.divide(a, b));
+        quotient = String.valueOf(calc.divide(a, b)); //<- calling it again
       } catch (ArithmeticException e) {
           //Ratel will transport exception thrown by the remote service implementation
           quotient = "<undefined>";
