@@ -17,6 +17,7 @@ Just add an annotation that marks your service subject to be discoverable on dem
 
 ```java    
     
+    @Service
     @Publish //<-- service provider 
     class FooServiceImpl implements FooService{ 
   
