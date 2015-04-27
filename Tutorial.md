@@ -11,7 +11,7 @@ java -jar ratel-server-<version>.jar
 ```
 As the server is up running, we can create and run our first distributed system:
 
-# Implement a server
+# Implement a service
 In this example we will implement a service with use of spring boot. First, we create appropriate pom.xml with dependendencies to spring boot and ratel:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -47,3 +47,28 @@ In this example we will implement a service with use of spring boot. First, we c
 </project>
 
 ``` 
+
+Now, let's assume that we want to have a service with such a contract:
+
+```java
+public interface CalculatorService {
+
+  int add(int a, int b);
+  
+  int divide(int a, int b);
+}
+```
+We implement it and put @Service and @Publish annotations on the implementation:
+```java
+@Publish
+@Service
+public class CalculatorServiceImpl implements CalculatorService {
+
+  public int add(int a, int b) {
+    return a + b;
+  }
+
+  public int divide(int a, int b) {
+    return a / b;
+  }
+```
