@@ -91,7 +91,8 @@ Once you start this application your Calculator service should be up, running an
 
 
 # Implement a client
-Once the service is ready, let's create a simple client for it. If you want to use a service in your app, all you need to do is to use @EnableServiceDiscovery configuration and annotate a field with @Discover. All together put inside a simple console spring application looks like this:
+Once the service is ready, let's create a simple client for it. We can start with the same pom.xml as was used for the service and then just implement an examplary application.
+If you want to use a service in your app, all you need to do is to use @EnableServiceDiscovery configuration and annotate a field with @Discover. All together put inside a simple console spring application looks like this:
 
 
 ```java
