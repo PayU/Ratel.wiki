@@ -87,7 +87,7 @@ public class Calculator {
 
 }
 ```
-Once you start this application your Calculator service should be up, running and registered in the discovery server. You can check it by looking up 
+Once you start this application your Calculator service should be up, running and registered in the discovery server. You can check it by looking up http://localhost:8090/services/
 
 
 # Implement a client
