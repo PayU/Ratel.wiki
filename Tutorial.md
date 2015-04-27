@@ -72,3 +72,73 @@ public class CalculatorServiceImpl implements CalculatorService {
     return a / b;
   }
 ```
+
+Now let's put it all together into spring application:
+```java
+@Configuration
+@EnableAutoConfiguration
+@EnableServiceDiscovery
+@ComponentScan(basePackageClasses={CalculatorServiceImpl.class})
+public class Calculator {
+  
+  public static void main(String[] args) {
+    SpringApplication.run(Calculator.class, args);
+  }
+
+}
+```
+Once you start this application your Calculator service should be up, running and registered in the discovery server. You can check it by looking up 
+
+
+# Implement a client
+Once the service is ready, let's create a simple client for it. If you want to use a service in your app, all you need to do is to use @EnableServiceDiscovery configuration and annotate a field with @Discovery:
+```java
+@Configuration
+@EnableServiceDiscovery
+@Component
+public class MyApplication{
+  
+  @Discover
+  private CalculatorService calc;
+  
+  private boolean running;
+  
+  public static void main(String[] args) {
+      SpringApplication app = new SpringApplication(MyApplication.class);
+      app.setWebEnvironment(false);
+      ConfigurableApplicationContext ctx = app.run(args);
+      
+      MyApplication myApp = ctx.getBean(MyApplication.class);
+      myApp.playConsoleGame();
+      
+      ctx.close();
+  }
+
+  private void playConsoleGame() {
+    running = true;
+    Scanner scanner = new Scanner(System.in);
+    int a, b, sum;
+    String quotient;
+    
+    while (running) {
+      System.out.println("Please enter two numbers separated by whitespace");
+      a = scanner.nextInt();
+      b = scanner.nextInt();
+      
+      sum = calc.add(a, b);
+      
+      try {
+        quotient = String.valueOf(calc.divide(a, b));
+      } catch (ArithmeticException e) {
+          //Ratel will transport exception thrown by the remote service implementation
+          quotient = "<undefined>";
+      }
+      
+      System.out.printf("Sum of your numbers is %d\nInteger quotient is %s\n\n\n", sum, quotient);;
+      
+      System.out.println("Try again (y/n)?");
+      running = scanner.next("[yY]|[nN]").equalsIgnoreCase("y");
+    }    
+  }  
+}
+```
