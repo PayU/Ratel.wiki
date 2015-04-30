@@ -22,4 +22,4 @@ public class MyClientApp {
 ```
 On client side, when application context is starting, during the properties populating phase, RemoteAutowireCandidateResolver resolves all autowired injection points annotated with @Discover annotation and injects a lazy proxy bound to the declared field/parameter type. The endpoints for this service will discovered at a first usage of the proxy.
 
-For more details please refer to sectin [[Examples|Examples]]
+For more details please refer to section [[Examples|Tutorial]]
