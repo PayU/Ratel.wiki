@@ -44,7 +44,7 @@ Just inject a service that you want to use to your code:
   }
 ```
 And this is all you need to have a working distributed SOA system with [[features|Ratel features]] such as:
-* [[Service discoverability|service-discoverability]]
+* [[Service discoverability|Service discoverability principle]]
 * [[Load-balancing|load-balancing]]
 * [[Monitoring|monitoring]]
 * [[Traceability & documentation|traceability]]
