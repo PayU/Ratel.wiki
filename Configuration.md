@@ -37,3 +37,7 @@ On service provider side you need to configure two properties:
 jboss.bind.address=<network address of the application>
 jboss.bind.port=<port of http listener of your application>
 ```
+OR
+```properties
+serviceDiscovery.selfAddress=<network address of the application, including port>
+```
