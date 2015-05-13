@@ -49,6 +49,7 @@ And this is all you need to have a working distributed SOA system with [[feature
 * [[Monitoring|monitoring]]
 * [[Traceability & documentation|traceability]]
 * [[On-line service registry|Registry server]]
+* [[Standalone client]]
 
 # Further reading
  * [[Configuration|configuration]]
