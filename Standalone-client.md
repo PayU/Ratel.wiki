@@ -2,7 +2,8 @@ If you want to use a Ratel service client in a specific environment, such as leg
 
 ```java
 
-   MyService myServiceClient = RatelStandaloneFactory.fromZookeeperServer().getServiceProxy(MyService.class);
+   RatelStandaloneFactory ratelClientFactory = RatelStandaloneFactory.fromZookeeperServer();
+   MyService myServiceClient = ratelClientFactory.getServiceProxy(MyService.class);
 
    myServiceClient.doMyBusinessMethod(...);
 ```
