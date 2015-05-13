@@ -1,0 +1,10 @@
+If you want to use a Ratel service client in a specific environment, such as legacy system with no Spring 4+ container, you can construct a standalone client for serviecs registerd by Ratel. In order to do so, use one of factory methods from [[RatelStandaloneFactory|https://github.com/PayU-Tech/Ratel/blob/master/core/src/main/java/com/payu/ratel/client/standalone/RatelStandaloneFactory.java]], like that"
+
+```java
+
+   MyService myServiceClient = RatelStandaloneFactory.fromZookeeperServer().getServiceProxy(MyService.class);
+
+   myServiceClient.doMyBusinessMethod(...);
+```
+
+This produces a [[fully featured|Ratel features]] Ratel service client, 100% equivalent to the one injected with @Discover annotation.
