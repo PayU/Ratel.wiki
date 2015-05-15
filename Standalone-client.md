@@ -9,11 +9,11 @@ If you want to use a Ratel service client in a specific environment, such as leg
 ```
 You can choose from 5 convinient static methods:
 ```java
-RatelStandaloneFactory fromZookeeperServer(zookeeperAddress);
-RatelStandaloneFactory fromRatelServer(ratelServerAddr);
-RatelStandaloneFactory fromZookeeperServer();
-RatelStandaloneFactory fromRatelServer();
-RatelStandaloneFactory fromAnyConfiguration();
+RatelStandaloneFactory.fromZookeeperServer(zookeeperAddress);
+RatelStandaloneFactory.fromRatelServer(ratelServerAddr);
+RatelStandaloneFactory.fromZookeeperServer();
+RatelStandaloneFactory.fromRatelServer();
+RatelStandaloneFactory.fromAnyConfiguration();
 ```
 If you have configured your application with zookeeper or ratel server address then you don't have to specify it explicitly once again. Ratel will figure it out for you.
 
