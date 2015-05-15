@@ -11,9 +11,9 @@ You can choose from 5 convinient static methods:
 ```java
 RatelStandaloneFactory.fromZookeeperServer(zookeeperAddress);
 RatelStandaloneFactory.fromRatelServer(ratelServerAddr);
-RatelStandaloneFactory.fromZookeeperServer();
-RatelStandaloneFactory.fromRatelServer();
-RatelStandaloneFactory.fromAnyConfiguration();
+RatelStandaloneFactory.fromZookeeperServer(); // takes serviceDiscovery.zkHost system property
+RatelStandaloneFactory.fromRatelServer(); // takes serviceDiscovery.address system property
+RatelStandaloneFactory.fromAnyConfiguration(); // takes one of the above two properties (only one must exist)
 ```
 If you have configured your application with zookeeper or ratel server address then you don't have to specify it explicitly once again. Ratel will figure it out for you.
 
