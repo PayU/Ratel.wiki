@@ -41,3 +41,17 @@ OR, in case you don't use JBoss:
 ```properties
 serviceDiscovery.selfAddress=<network address of the application, including port>
 ```
+
+# Optional configuration parameters
+## Disabling Ratel in your spring context
+You can disable ratel by setting the following property:
+```properties
+serviceDiscovery.enabled=false
+```
+
+## Controlling communication timeouts
+Connection timeout is a maximum time ratel client will wait for a connection to a remote service, and read timeout is a maximum time ratel client will wait for a response from a service it has successfully sent request to. By default Ratel sets both connection and read timeouts to 30 seconds, you can adjust them with the following properties:
+```properties
+ratel.connectTimeout=1000 # timeout given in milliseconds
+ratel.readTimeout=1000
+```
