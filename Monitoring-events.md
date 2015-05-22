@@ -24,4 +24,4 @@ public class MonitoringEvent implements ServiceCallListener {
 ```
 
 # Important note
-Please note that client sand services have separate contexts (most typically they reside in different machines) so you have to monitor events separately on client and on server side. In particular, a listener registered on client side won't be notified about ServiceInstance*Evewnts and vice-versa.
+Please note that clients and services have separate contexts, (most typically they reside in different machines) so you have to monitor events separately on client and on server side. In particular, a listener registered on client side won't be notified about ServiceInstance*Evewnts and vice-versa.
