@@ -2,7 +2,7 @@ This tutorial shows how to create a simple application that uses Ratel mechanism
 
 # Downloading
 All Ratel artifacts are available in the [[maven central|http://search.maven.org/]] repository, so maven will download them for you automatically, as soon as add a dependency to you project.  The only exception to this rule is a ratel-server which is released as a separate executable jar. You can download the ratel server from here:
-[[http://search.maven.org/#artifactdetails%7Ccom.payu.ratel%7Cratel-server%7C1.2.3%7Cjar]] (please note the version number in the url).  
+[[http://search.maven.org/#artifactdetails%7Ccom.payu.ratel%7Cratel-server%7C1.2.7%7Cjar]] (please note the version number in the url).  
 
 # Starting the server
 Once you downloaded it and saved to your disc, you can run the server in the console:
