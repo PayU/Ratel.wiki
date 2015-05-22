@@ -7,7 +7,7 @@ Every communication between ratel client and server raises events that can be us
 
 The events contain information about creation time and ProcessContext so you can combine these monitoring events with [[Traceability]] feature to build flexible monitoring tools. 
 
-# Subscribing communication events
+# Subscribing to communication events
 If you want to subscribe to the events, you just need to register a bean that implements one of the following interfaces: 
 * Instances of RemoteServiceCallListener will be notified of RemoteServiceCallEvent and RemoteServiceResponseEvent
 * Instances of ServiceInstanceCallListener will be notified of ServiceInstanceCallEvent and ServiceInstanceResponseEvent
@@ -23,3 +23,6 @@ public class MonitoringEvent implements ServiceCallListener {
   }
 }
 ```
+
+# Important note
+Please note that client sand services have separate contexts (most typically they reside in different machines) so you have to monitor events separately on client and on server side. In particular, a listener registered on client side won't be notified about ServiceInstance*Evewnts and vice-versa.
