@@ -11,3 +11,6 @@ Ratel can log execution time on both client and server time, so that you can obs
 
 # Application specific heart-beat
 Issue soon-to-appear. Tracked at [[Issue #27|https://github.com/PayU-Tech/Ratel/issues/27]]
+
+# Monitoring events
+Each communication between Ratel client and Ratel-exposed-service triggers events on both client side. More on this topic in the [[Monitoring events]] page.
