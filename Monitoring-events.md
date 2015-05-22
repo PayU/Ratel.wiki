@@ -20,8 +20,7 @@ public class MonitoringEvent implements ServiceCallListener {
   public void remoteServiceCalled(RemoteServiceCallEvent event){ 
    //this method will be called when a client sends a request to a remote service
     ...
-  }
-}
+
 ```
 
 # Important note
