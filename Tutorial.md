@@ -11,6 +11,7 @@ java -jar ratel-server-<version>.jar
 ```
 As the server is up running, we can create and run our first distributed system:
 
+
 # Implement a service
 In this example we will implement a service with use of spring boot. First, we create appropriate pom.xml with dependendencies to spring boot and ratel:
 ```xml
@@ -145,3 +146,9 @@ public class MyApplication{
   }  
 }
 ```
+
+# Further reading
+* [[Standalone client]]
+* [[Exporting services]]
+* [[Creating service clients]]
+* [[Configuration]]
