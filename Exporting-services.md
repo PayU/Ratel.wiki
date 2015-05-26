@@ -4,7 +4,7 @@ There is only one way of registering a service in the registry server. You can u
 @Publish
 public class MyServiceImpl implements MyService {
 ```
-A default behavior of @Publish annotation is that the first interface implemented by a bean (here: MyService) is considered a service contract and with use of this contract, the service is registered in the service registry. 
+A default behavior of [[@Publish|http://payu-tech.github.io/Ratel/apidocs/com/payu/ratel/Publish.html]] annotation is that the first interface implemented by a bean (here: MyService) is considered a service contract and with use of this contract, the service is registered in the service registry. 
 
 If you want to control a contract used for registering the service, you can parametrize the anntation:
 ```java
