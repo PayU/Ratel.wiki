@@ -1,5 +1,5 @@
 # Ratel test context
-Ratel comes with a simple support for JUnit tests. It introduces a concept of [[RatelTestContext|https://github.com/PayU-Tech/Ratel/blob/master/test-utils/src/main/java/com/payu/ratel/tests/RatelTestContext.java]] that is available during test execution and:
+Ratel comes with a simple support for JUnit tests. It introduces a concept of [[RatelTestContext|http://payu-tech.github.io/Ratel/test-apidocs/com/payu/ratel/tests/RatelTestContext.html]] that is available during test execution and:
 * Guarantees that there's a running [[Registry server]] that allows you to register or unregister instances of any service during  test execution
 * Allows you to declaratively start certain services before test method is executed
 * Allows you to imperatively start or stop services during test execution. 
