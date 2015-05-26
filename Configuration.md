@@ -19,7 +19,7 @@ serviceDiscovery.address=http://ratel-server.mydomain.com:8090/server/discovery 
 ```
 
 ## Add spring configuration you your application:
-If you are using your own java configuration, just add an annotation @EnableServiceDiscovery on it:
+If you are using your own java configuration, just add an annotation [[@EnableServiceDiscovery|http://payu-tech.github.io/Ratel/apidocs/com/payu/ratel/config/EnableServiceDiscovery.html]] on it:
 ```java
 @EnableServiceDiscovery
 public class MyConfiguration {...
