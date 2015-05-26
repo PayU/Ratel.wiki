@@ -9,9 +9,9 @@ The events contain information about creation time and ProcessContext so you can
 
 # Subscribing to communication events
 If you want to subscribe to the events, you just need to register a bean that implements one of the following interfaces: 
-* Instances of RemoteServiceCallListener will be notified of RemoteServiceCallEvent and RemoteServiceResponseEvent
-* Instances of ServiceInstanceCallListener will be notified of ServiceInstanceCallEvent and ServiceInstanceResponseEvent
-* Instances of ServiceCallListener will be notified of all four events. 
+* Instances of [[RemoteServiceCallListener|http://payu-tech.github.io/Ratel/apidocs/com/payu/ratel/context/RemoteServiceCallListener.html]] will be notified of RemoteServiceCallEvent and RemoteServiceResponseEvent
+* Instances of [[ServiceInstanceCallListener|http://payu-tech.github.io/Ratel/apidocs/com/payu/ratel/context/ServiceInstanceCallListener.html]] will be notified of ServiceInstanceCallEvent and ServiceInstanceResponseEvent
+* Instances of [[ServiceCallListener|http://payu-tech.github.io/Ratel/apidocs/com/payu/ratel/context/ServiceCallListener.html]] will be notified of all four events. 
 
 Examplary use:
 ```java
