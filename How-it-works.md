@@ -20,6 +20,6 @@ public class MyClientApp {
    @Discover
    MyService serviceClient; //<- lazy proxy for _MyService_ will be injected here
 ```
-On client side, when application context is starting, during the properties populating phase, RemoteAutowireCandidateResolver resolves all autowired injection points annotated with @Discover annotation and injects a lazy proxy bound to the declared field/parameter type. The endpoints for this service will discovered at a first usage of the proxy.
+On client side, when application context is starting, during the properties populating phase, RemoteAutowireCandidateResolver resolves all autowired injection points annotated with [[@Discover|http://payu-tech.github.io/Ratel/apidocs/com/payu/ratel/Discover.html]] annotation and injects a lazy proxy bound to the declared field/parameter type. The endpoints for this service will discovered at a first usage of the proxy.
 
 For more details please refer to section [[Examples|Tutorial]]
