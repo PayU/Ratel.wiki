@@ -10,7 +10,7 @@ At the moment Ratel does not support api versioning.
 
 # Absolute address of a service
 When service is registered, its absolute address is build according to this scheme
-http://<value of property jboss.bind.address>:<value of property jboss.bind.port>/<dispatcher servlet's context path>/ratelServices/<name of service first interface>
+http://&lt;value of property jboss.bind.address&gt;:&lt;value of property jboss.bind.port&gt;/<dispatcher servlet's context path>/ratelServices/<name of service first interface>
 This is specific solution, that assumes that both jboss.bind.address and jboss.bind.port are set. In the future a more generic solution of generation of the service absolute address will be implemented.
 
 Progress on this issue is tracked in issue [[#26|https://github.com/PayU-Tech/Ratel/issues/26]]
