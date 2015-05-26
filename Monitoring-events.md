@@ -1,7 +1,7 @@
 # Events in communication with services
 Every communication between ratel client and server raises events that can be used to monitor application health. The events are risen when service is called and when it returns either normal or exceptional result. The following list contains all types of events currently supported by Ratel:
 * [[RemoteServiceCallEvent|http://payu-tech.github.io/Ratel/apidocs/com/payu/ratel/context/RemoteServiceCallEvent.html]] is risen when a client sends a request to a remote service.
-* [[RemoteServiceResponseEventhttp://payu-tech.github.io/Ratel/apidocs/com/payu/ratel/context/RemoteServiceResponseEvent.html]] is risen when a client receives a response form the service (either normal or exceptional)
+* [[RemoteServiceResponseEvent|http://payu-tech.github.io/Ratel/apidocs/com/payu/ratel/context/RemoteServiceResponseEvent.html]] is risen when a client receives a response form the service (either normal or exceptional)
 * [[ServiceInstanceCallEvent|http://payu-tech.github.io/Ratel/apidocs/com/payu/ratel/context/ServiceInstanceCallEvent.html]]  is risen when a particular instance of a service is called (on server side).
 * [[ServiceInstanceResponseEvent|http://payu-tech.github.io/Ratel/apidocs/com/payu/ratel/context/ServiceInstanceResponseEvent.html]]  is risen when a particular instance of a service provides call result (normal or exceptional). 
 
