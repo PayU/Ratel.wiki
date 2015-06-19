@@ -10,7 +10,7 @@ Ratel can log execution time on both client and server time, so that you can obs
 
 
 # Application specific heart-beat
-Issue soon-to-appear. Tracked at [[Issue #27|https://github.com/PayU-Tech/Ratel/issues/27]]
+Every service registered in Ratel can be sent a heartbeat request. The request is sent to a service url (which can be retrieved from Ratel) with a http HEAD method. The default handler will return http 200 response. There is an issue that will allow service to implement custom healthcheck handler [[Issue #41|https://github.com/PayU-Tech/Ratel/issues/41]]. The MonitoringApplication is an example how to use heartbeats to check services aviability.
 
 # Monitoring events
 Each communication between Ratel client and Ratel-exposed-service triggers events on both client side. More on this topic in the [[Monitoring events]] page.
