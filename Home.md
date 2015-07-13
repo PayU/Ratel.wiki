@@ -57,5 +57,4 @@ And this is all you need to have a working distributed SOA system with [[feature
  * [[Server implementations|Registry server]]
  * [[Testing capabilities]]
  * [[10 minutes tutorial|tutorial]]
-
-
+ * [Java microservices made easy with Ratel - Łukasz Puławski (video in Polish)](https://www.youtube.com/watch?v=27bY3E4CJRg)
