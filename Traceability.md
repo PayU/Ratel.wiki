@@ -16,7 +16,7 @@ public void firstJob() {
     second.secondJob(); //<- Ratel guarantees that ProcessContext will be populated to a remote 
 }
 
-public class SecondServiceImpl implements SecondtService{
+public class SecondServiceImpl implements SecondService{
 ...
 public void secondJob() {
   LOGGER.info("Doing 2nd " + ProcessContext.getInstance().getProcessId());
