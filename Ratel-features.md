@@ -20,7 +20,7 @@ Whenever you call a method of MyApp#sreviceClient, Ratel ensures that appropriat
 When you start multiple instances of service provider application, all clients will discover them all and will load-balance the traffic among multiple instances of MyService. You don't need to configure or implement anything.
 
 # Scalability on demand
-If you need to horizontally scale MyService, all you need to do with ratel is to starta additional service providers. On the start-up they register new instances of a MyService in the service registry and these addresses will be populated to all clients within seconds. Effectively, the clients will load-balance traffic to MyService over greater number of instances.
+If you need to horizontally scale MyService, all you need to do with ratel is to start additional service providers. On the start-up they register new instances of a MyService in the service registry and these addresses will be populated to all clients within seconds. Effectively, the clients will load-balance traffic to MyService over greater number of instances.
 
 
 # Fail-fast mechanism
