@@ -22,7 +22,7 @@ Then you can write your test like that:
 ```java
 
 @RunWith(SpringJUnit4ClassRunner.class)
-@RatelTest(registerServices={CallingSreviceConfiguration.class, CalleeServiceConfiguration.class})
+@RatelTest(registerServices={CallingServiceConfiguration.class, CalleeServiceConfiguration.class})
 public class MyTest {
 
     @Discover
@@ -40,7 +40,7 @@ Adding a [[@RatelTest|https://github.com/PayU-Tech/Ratel/blob/master/test-utils/
 
 If you need a load-balancing in your test, just add multiple instances of the same configuration:
 ```java
-@RatelTest(registerServices={CallingSreviceConfiguration.class, 
+@RatelTest(registerServices={CallingServiceConfiguration.class, 
    CalleeServiceConfiguration.class, 
    CalleeServiceConfiguration.class, 
    CalleeServiceConfiguration.class})//3 instances of CalleeService will be available for the test.
@@ -49,7 +49,7 @@ If you need a load-balancing in your test, just add multiple instances of the sa
 If you need to control lifecycle of your service imperatively in your code, just inject RatelTestContext to your test and use it:
 ```java
 @RunWith(SpringJUnit4ClassRunner.class)
-@RatelTest(registerServices={CallingSreviceConfiguration.class})
+@RatelTest(registerServices={CallingServiceConfiguration.class})
 public class MyTest {
 
     @Discover
@@ -59,7 +59,7 @@ public class MyTest {
     private RatelTestContext ratelTestContext
 
     @Test
-    public void callerShouldCallCallign() throws Exception {
+    public void callerShouldCallCalling() throws Exception {
          ratelTestContext.startService(CaleeServiceConfiguration.class);
          ratelTestContext.waitForServicesRegistration(CaleeService.class);  
          ...
