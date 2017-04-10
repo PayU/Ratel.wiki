@@ -15,7 +15,7 @@ serviceDiscovery.zkHost=<zookeeper-address> # if you are using a zookeeper
 ```
 OR:
 ```
-serviceDiscovery.address=http://ratel-server.mydomain.com:8090/server/discovery # if you are using ratel server
+serviceDiscovery.ratelServerAddress=http://ratel-server.mydomain.com:8090/server/discovery # if you are using ratel server
 ```
 
 ## Add spring configuration to your application:
